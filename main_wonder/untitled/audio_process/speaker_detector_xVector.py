@@ -2,7 +2,7 @@ import time
 import numpy as np
 from pyannote.audio import Model, Inference
 
-PYANNOTE_KEY = 'NEW _ HF _ TOKEN'
+PYANNOTE_KEY = 'YOUR TOKEN'
 
 class SpeakerDetector:
     def __init__(self, npz_path):
